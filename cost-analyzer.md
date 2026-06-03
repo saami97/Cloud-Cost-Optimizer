@@ -1,4 +1,4 @@
-Title: Cloud cost anomaly explainer
+Title: SpendLens
 
 Background: A customer visit from an asset management company is planned in our office and we will be a part of hackathon to showcase them our demo.
 

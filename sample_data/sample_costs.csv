@@ -1,0 +1,33 @@
+date,linked_account_id,linked_account_name,service,region,usage_type,operation,tag_env,tag_owner,unblended_cost,amortized_cost,usage_amount,usage_unit
+2026-05-24,111111111111,prod-platform,Amazon EC2,us-east-1,BoxUsage:m5.2xlarge,RunInstances,prod,platform-team,88.00,81.20,64.0,Hours
+2026-05-24,111111111111,prod-platform,Amazon RDS,us-east-1,TimedStorage-ByteHrs,CreateDBInstance,prod,platform-team,45.00,43.10,31.0,GB-Mo
+2026-05-24,222222222222,shared-services,Amazon S3,us-west-2,TimedStorage-ByteHrs,PutObject,shared,storage-team,35.00,34.50,52.0,GB-Mo
+2026-05-24,111111111111,prod-platform,AWS Data Transfer,us-east-1,DataTransfer-Out-Bytes,DataTransfer,prod,platform-team,40.00,39.40,18.0,GB
+2026-05-25,111111111111,prod-platform,Amazon EC2,us-east-1,BoxUsage:m5.2xlarge,RunInstances,prod,platform-team,89.00,82.30,65.0,Hours
+2026-05-25,111111111111,prod-platform,Amazon RDS,us-east-1,TimedStorage-ByteHrs,CreateDBInstance,prod,platform-team,44.00,42.30,31.0,GB-Mo
+2026-05-25,222222222222,shared-services,Amazon S3,us-west-2,TimedStorage-ByteHrs,PutObject,shared,storage-team,35.00,34.50,52.0,GB-Mo
+2026-05-25,111111111111,prod-platform,AWS Data Transfer,us-east-1,DataTransfer-Out-Bytes,DataTransfer,prod,platform-team,40.00,39.40,18.0,GB
+2026-05-26,111111111111,prod-platform,Amazon EC2,us-east-1,BoxUsage:m5.2xlarge,RunInstances,prod,platform-team,90.00,83.10,65.0,Hours
+2026-05-26,111111111111,prod-platform,Amazon RDS,us-east-1,TimedStorage-ByteHrs,CreateDBInstance,prod,platform-team,45.00,43.10,31.0,GB-Mo
+2026-05-26,222222222222,shared-services,Amazon S3,us-west-2,TimedStorage-ByteHrs,PutObject,shared,storage-team,36.00,35.40,52.0,GB-Mo
+2026-05-26,111111111111,prod-platform,AWS Data Transfer,us-east-1,DataTransfer-Out-Bytes,DataTransfer,prod,platform-team,40.00,39.40,18.0,GB
+2026-05-27,111111111111,prod-platform,Amazon EC2,us-east-1,BoxUsage:m5.2xlarge,RunInstances,prod,platform-team,92.00,84.70,66.0,Hours
+2026-05-27,111111111111,prod-platform,Amazon RDS,us-east-1,TimedStorage-ByteHrs,CreateDBInstance,prod,platform-team,45.00,43.10,31.0,GB-Mo
+2026-05-27,222222222222,shared-services,Amazon S3,us-west-2,TimedStorage-ByteHrs,PutObject,shared,storage-team,35.00,34.50,52.0,GB-Mo
+2026-05-27,111111111111,prod-platform,AWS Data Transfer,us-east-1,DataTransfer-Out-Bytes,DataTransfer,prod,platform-team,41.00,40.20,18.0,GB
+2026-05-28,111111111111,prod-platform,Amazon EC2,us-east-1,BoxUsage:m5.2xlarge,RunInstances,prod,platform-team,91.00,83.90,66.0,Hours
+2026-05-28,111111111111,prod-platform,Amazon RDS,us-east-1,TimedStorage-ByteHrs,CreateDBInstance,prod,platform-team,46.00,44.10,31.0,GB-Mo
+2026-05-28,222222222222,shared-services,Amazon S3,us-west-2,TimedStorage-ByteHrs,PutObject,shared,storage-team,35.00,34.50,52.0,GB-Mo
+2026-05-28,111111111111,prod-platform,AWS Data Transfer,us-east-1,DataTransfer-Out-Bytes,DataTransfer,prod,platform-team,39.00,38.40,18.0,GB
+2026-05-29,111111111111,prod-platform,Amazon EC2,us-east-1,BoxUsage:m5.2xlarge,RunInstances,prod,platform-team,90.00,83.10,65.0,Hours
+2026-05-29,111111111111,prod-platform,Amazon RDS,us-east-1,TimedStorage-ByteHrs,CreateDBInstance,prod,platform-team,45.00,43.10,31.0,GB-Mo
+2026-05-29,222222222222,shared-services,Amazon S3,us-west-2,TimedStorage-ByteHrs,PutObject,shared,storage-team,35.00,34.50,52.0,GB-Mo
+2026-05-29,111111111111,prod-platform,AWS Data Transfer,us-east-1,DataTransfer-Out-Bytes,DataTransfer,prod,platform-team,40.00,39.40,18.0,GB
+2026-05-30,111111111111,prod-platform,Amazon EC2,us-east-1,BoxUsage:m5.2xlarge,RunInstances,prod,platform-team,89.00,82.30,65.0,Hours
+2026-05-30,111111111111,prod-platform,Amazon RDS,us-east-1,TimedStorage-ByteHrs,CreateDBInstance,prod,platform-team,45.00,43.10,31.0,GB-Mo
+2026-05-30,222222222222,shared-services,Amazon S3,us-west-2,TimedStorage-ByteHrs,PutObject,shared,storage-team,35.00,34.50,52.0,GB-Mo
+2026-05-30,111111111111,prod-platform,AWS Data Transfer,us-east-1,DataTransfer-Out-Bytes,DataTransfer,prod,platform-team,40.00,39.40,18.0,GB
+2026-05-31,111111111111,prod-platform,Amazon EC2,us-east-1,BoxUsage:m5.2xlarge,RunInstances,prod,platform-team,149.00,138.10,104.0,Hours
+2026-05-31,111111111111,prod-platform,Amazon RDS,us-east-1,TimedStorage-ByteHrs,CreateDBInstance,prod,platform-team,46.00,44.10,31.0,GB-Mo
+2026-05-31,222222222222,shared-services,Amazon S3,us-west-2,TimedStorage-ByteHrs,PutObject,shared,storage-team,36.00,35.40,52.0,GB-Mo
+2026-05-31,111111111111,prod-platform,AWS Data Transfer,us-east-1,DataTransfer-Out-Bytes,DataTransfer,prod,platform-team,43.00,42.20,19.0,GB

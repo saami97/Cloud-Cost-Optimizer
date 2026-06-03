@@ -1,4 +1,4 @@
-# Cloud Cost Anomaly Explainer Plan
+# SpendLens Plan
 
 Generated from `cost-analyzer.md`
 Mode: Hackathon / demo
@@ -220,7 +220,7 @@ The user should see the answer in this order:
 
 ```
 ┌──────────────────────────────────────────────────────────────────┐
-│ Header: Cloud Cost Anomaly Explainer                             │
+│ Header: SpendLens                                                │
 │ Small status line: data source, date range, last refresh         │
 ├──────────────────────────────────────────────────────────────────┤
 │ Spike summary                                                     │
